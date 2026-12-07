@@ -3,15 +3,15 @@ Fusobacterium nucleatum* subsp. *animalis* comprises two clades, and only one of
 
 **What the analysis found.** Disease-specific survival tracks Fna C2 and not Fna C1, and the C2 estimate is unchanged when both clades are modelled together. Three pre-specified analyses were negative and limit what that means: tumour enrichment is not clade-exclusive, there is no association with the host immune phenotype (the pre-specified primary endpoint), and clade resolution does not demonstrably improve prognostic discrimination over genus-level detection at these event counts.
 
-`_common.py` | Shared loading, analysis-set construction and Cox helpers |
-| `01_fetch_inputs.py` | FigShare OTU tables, SRA run metadata, cBioPortal clinical data |
-| `02_extract_genus.R` | Collapses the authors' SILVA tables to genus *Fusobacterium* |
-| `03_clade_specificity.py` | T7 (C1 vs C2 Cox models), T8 (specification stability) |
-| `04_genus_vs_clade.py` | T9, T9b (genus vs clade, with C-index) |
-| `05_cindex_bootstrap.py` | T12 (bootstrap intervals on C-index differences) |
-| `06_survival_robustness.py` | T13–T16 (Kaplan–Meier, competing risks, robustness, depth) |
-| `07_figures.py` | Figures 1, 2 and S1–S5 from the tables (supplementary figures numbered by citation order) |
-| `08_supplementary.py` | Supplementary workbook and per-patient dataset |
+`_common.py` | Shared loading, analysis-set construction and Cox helpers
+`01_fetch_inputs.py` | FigShare OTU tables, SRA run metadata, cBioPortal clinical data
+`02_extract_genus.R` | Collapses the authors' SILVA tables to genus *Fusobacterium*
+`03_clade_specificity.py` | T7 (C1 vs C2 Cox models), T8 (specification stability)
+`04_genus_vs_clade.py` | T9, T9b (genus vs clade, with C-index)
+`05_cindex_bootstrap.py` | T12 (bootstrap intervals on C-index differences)
+`06_survival_robustness.py` | T13–T16 (Kaplan–Meier, competing risks, robustness, depth)
+`07_figures.py` | Figures 1, 2 and S1–S5 from the tables (supplementary figures numbered by citation order)
+`08_supplementary.py` | Supplementary workbook and per-patient dataset |
 
 ## Which estimate to report
 
